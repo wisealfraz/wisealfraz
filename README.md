@@ -1,25 +1,31 @@
-<h1 align="center">Hi 👋, I'm Wise</h1>
-<h3 align="center">Backend Developer | Database Administrator | Open-Source Contributor</h3>
+<div align="center">
+  <img src="https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif" width="100%" height="500" />
+</div>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=wisealfraz1234&label=Profile%20views&color=0e75b6&style=flat" alt="wisealfraz1234" /> </p>
+<h1 align="left">Hi there, I'm Wise!</h1>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=wisealfraz1234" alt="wisealfraz1234" /></a> </p>
+<p><strong>Full-Stack Developer | Database Administrator | Open-Source Contributor</strong></p>
 
-- 🔭 I’m currently working with **SQL, Python and MongoDB**
 
-- 🌱 I’m currently learning **Frameworks which includes FastAPI, Django. In addition, I am learning NumPy and Pandas.**
+---
 
-- 📫 How to reach me **wise@wisealfraz.com**
+<h2 align="left">About me</h2>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+<div align="left">
+  <p>🧑🏻‍💻 <strong>Work:</strong> Currently working with <strong>Python, SQL, Linux, Git, GitHub, and Cyber Security </strong>.</p>
+  <p>📚 <strong>Learning:</strong> Django, Flask, PostgreSQL, and Cloud Computing.</p>
+  <p>🎯 <strong>Goals:</strong> Develop a private <strong>AI-powered Language Learning software </strong>.</p>
+  <p>🏅 <strong>Hobbies:</strong> <strong>STEM, Cosmology, Psychology, Neuroscience, Calculus, Philosophy, Chess, and Criminology </strong>.</p>
+  <p>💌 <strong>Email:</strong> wise@wisealfraz.com</p>
+</div>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=wisealfraz1234&show_icons=true&locale=en&layout=compact" alt="wisealfraz1234" /></p>
+<h2 align="left">Tech Stack</h2>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=wisealfraz1234&show_icons=true&locale=en" alt="wisealfraz1234" /></p>
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=python&perline=14&theme=dark"/>
+</div>
 
+---
 
