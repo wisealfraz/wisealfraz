@@ -6,26 +6,25 @@
 
 <p><strong>Data Analyst | Database Administrator | Open-Source Contributor</strong></p>
 
-
 ---
 
 <h2 align="left">About me</h2>
 
 <div align="left">
-  <p>🧑🏻‍💻 <strong>Work:</strong> Currently working with <strong>Microsoft Power BI</strong>.</p>
-  <p>📚 <strong>Learning:</strong> Python and SQL</p>
-  <p>🎯 <strong>Goals:</strong> Become a <strong>Data Engineer </strong>.</p>
-  <p>🏅 <strong>Hobbies:</strong> <strong>STEM, Cosmology, Psychology, Neuroscience, Philosophy, Chess, and Criminology</strong>.</p>
-  <p>💌 <strong>Email:</strong><a href="mailto:wisealfraz@wisealfraz.com"> wisealfraz@wisealfraz.com</a></p>
+  <p>👨🏻‍💻 <strong>Learning:</strong> Currently learning <strong>Microsoft Power BI (DAX Formulas).</strong></p>
+  <p>📚 <strong>Practicing:</strong> Along side improving Python and SQL</p>
+  <p>🎯 <strong>Goals:</strong> Become a <strong>Data Engineer.</strong></p>
+  <p>🏅 <strong>Hobbies:</strong> <strong>STEM, Cosmology, Psychology, Neuroscience, Philosophy, Chess, and Criminology.</strong></p>
+  <p>💌 <strong>Email:</strong> <a href="mailto:wisealfraz@wisealfraz.com">wisealfraz@wisealfraz.com</a></p>
 </div>
 
 ---
 
-<h2 align="left">Tech Stack</h2>
+<h2 align="left">Skills</h2>
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=python,power bi,excel,mysql,git,github&perline=14&theme=dark"/>
+  <p>📊 <strong>Microsoft Excel : Data cleaning, Formulas, Power Query, Pivot Tables, Chart and Dashboards</strong></p>
+  <p>🗄️ <strong>SQL : Database Creation, Updating, Group by, Joins, Subqueries and handling Administrative roles</strong>
+  <p> <strong>Power BI : Importing data from different sources, Transforming Data, Data modeling, creating schemas, Baic DAX formulas, Creating Visuals and formatting them</strong></p>
+  <p>🐍 <strong>Basic Python</strong></p>
 </div>
-
----
-
