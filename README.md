@@ -25,6 +25,6 @@
 <div align="left">
   <p>📊 <strong>Microsoft Excel : Data cleaning, Formulas, Power Query, Pivot Tables, Chart and Dashboards</strong></p>
   <p>🗄️ <strong>SQL : Database Creation, Updating, Group by, Joins, Subqueries and handling Administrative roles</strong>
-  <p> <strong>Power BI : Importing data from different sources, Transforming Data, Data modeling, creating schemas, Baic DAX formulas, Creating Visuals and formatting them</strong></p>
+  <p>📈<strong>Power BI : Importing data from different sources, Transforming Data, Data modeling, creating schemas, Baic DAX formulas, Creating Visuals and formatting them</strong></p>
   <p>🐍 <strong>Basic Python</strong></p>
 </div>
